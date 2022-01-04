@@ -5,3 +5,4 @@ This report will help to create multiple parameters with dependency on each para
 1. Create Embedded data set and Data source
 2. In design surface choose table report, add required columns.
 3. Choose the background colors and change the font size and font types if required. 
+
